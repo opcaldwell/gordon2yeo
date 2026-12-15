@@ -1,4 +1,4 @@
-# gordon2yeo - Seeded transformation of Gordon to Yeo parcellations. Method can be adapted for unseeded comparisons.
+# gordon2yeo - seeded transformation of Gordon to Yeo parcellations. can be adapted for unseeded comparisons.
 
 Map Gordon-333 cortical parcels (+19 subcortical structures) to Yeo-7 networks, then summarize which networks carry the stable edges from a set of seed regions.
 
