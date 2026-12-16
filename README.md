@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Y2G_manuscript.png" alt="Gordon-333 parcels coloured by Yeo-7 network" width="900">
+  <img src="Y2G_manuscript.png" alt="Gordon-333 parcels coloured by Yeo-7 network" width="1000">
 </p>
 # gordon2yeo - seeded transformation of Gordon (352) to Yeo (7) parcellations. can be adapted for unseeded comparisons. 
 
