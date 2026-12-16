@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="/Volumes/NeuroPhD/yabplot_flow/'manuscript figs'/Y2G_manuscript.png" alt="Gordon-333 parcels coloured by Yeo-7 network" width="750">
+  <img src="/Volumes/NeuroPhD/yabplot_flow/'manuscript_figs'/Y2G_manuscript.png" alt="Gordon-333 parcels coloured by Yeo-7 network" width="750">
 </p>
 
 <p align="center">
