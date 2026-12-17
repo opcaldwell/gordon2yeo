@@ -4,7 +4,7 @@
 
 # gordon2yeo - seeded transformation of Gordon (352) to Yeo (7) parcellations. can be adapted for unseeded comparisons. 
 
-This repo details a method for whole-brain and ROI-specific transformation of MRI data parcellated using the Gordon-352 atlas, with network-based representations based on the Yeo-7 atlas. This tool may be particularly relevant for researchers using ABCD study data. ABCD-BIDS Community pconn connectivity matrices, available in releases <6.2 with a valid DUC credential, are pre-parcellated using the Gordon-352 atlas. This brief pipeline shows how to assign individual nodes back to their respective functional networks and provides an example script to generate glass brain figures.
+This repo details a method for transforming whole-brain and ROI-specific MRI data parcellated using the Gordon-352 atlas into network-based representations from the Yeo-7 atlas. This tool may be particularly relevant for researchers using ABCD study data. ABCD-BIDS Community pconn connectivity matrices, available in releases <6.2 with a valid DUC credential, are pre-parcellated using the Gordon-352 atlas. This brief pipeline shows how to assign individual nodes back to their respective functional networks and provides an example script to generate glass brain figures.
 
 Map Gordon-333 cortical parcels (+19 subcortical structures) to Yeo-7 networks, then summarize which networks carry the stable edges from a set of seed regions.
 
